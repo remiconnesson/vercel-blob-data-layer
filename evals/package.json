@@ -1,0 +1,24 @@
+{
+  "name": "blob-db-evals",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "tsx --env-file=../.env.local smoke-test.ts",
+    "eval": "tsx --env-file=../.env.local run-evals.ts",
+    "validate-grader": "tsx --env-file=../.env.local validate-grader.ts",
+    "hello": "tsx --env-file=../.env.local hello-harness.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/harness": "latest",
+    "@ai-sdk/harness-claude-code": "latest",
+    "@ai-sdk/sandbox-vercel": "latest",
+    "@vercel/blob": "^2.6.1",
+    "ai": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
