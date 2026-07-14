@@ -1,0 +1,16 @@
+{
+  "name": "vercel-blob-data-layer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill (skills.sh) providing a typed data layer on Vercel Blob for apps without a database",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vercel/blob": "^2.6.1",
+    "typescript": "^5.9.0"
+  },
+  "packageManager": "pnpm@10.30.3"
+}
